@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.pai {
+    width: 600px;
+    height: 600px;
+    border: 1px solid black;
+    margin: 10em auto;
+    /* position: relative; */
+}
+
+.filho {
+    width: 400px;
+    height: 400px;
+    border: 1px solid red;
+    margin: 6em auto;
+    position: relative;
+}
+
+.neto-1 {
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    position: relative;
+    top: 100px;
+    left: 100px;
+}
+
+.neto-2 {
+    width: 100px;
+    height: 100px;
+    background-color: brown;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+}
+
+.neto-3 {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.neto-4 {
+    width: 100px;
+    height: 100px;
+    background-color: green;
+      position: sticky;
+    top: 0px;
+    left: 0; 
+}
+
+.div-2 {
+    height: 100vh;
+}
+
+.neto-0 {
+   width: 100px;
+    height: 100px;
+    background-color: palevioletred;
+    position: sticky;
+    top: 0px;
+    left: 0; 
+}

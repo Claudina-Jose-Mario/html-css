@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    position: relative;
+}
+
+.container-texto {
+    width: 80%;
+    height: 100vh;
+    background-color: bisque;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 5em;
+
+}
+
+h2 {
+    color: white;
+}
+
+p {
+    text-align: left;
+}
+
+.container-menu p {
+    color: white;
+    padding: 0.8em;
+} 
+
+
+.container-menu {
+    width: 20%;
+    min-width: 280px;
+    height: 100vh;
+    background-color: rgb(16, 216, 216);
+    position: fixed;
+    top: 0;
+    right: 0;
+    padding: 2em;
+}
+
+ul {
+    list-style-type: none;
+}
+
+li {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.60);
+    padding: 1em;
+     
+}
+
+a {
+    text-decoration: none;
+     color: white;
+    
+  
+}
+
+.clock-cor {
+    color: red;
+    font-size: 2rem;
+}
+
